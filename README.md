@@ -1,10 +1,5 @@
-PIR8 GTAVI
-
-claude please stop making progress i swear
-
-Gta 6 port .exe, .iso and .py
-PORT BRASILEIRO FEITO PELO WND2026!
-Gringos não roubam o meu codigo >:(
-Inspirado por Leonida
-Só jogue ok
-Github só não derruba esse repo por favor
+im closing this.
+no one supports my project
+even my family doesnt believe that i can do it.
+i have no potential
+and ill never have.
